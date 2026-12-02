@@ -1,0 +1,18 @@
+{
+  "note": "Kết hợp hai thay đổi có ích: fliplr (thu3 hơn thu2 5.7 điểm) và FDA (thu5 hơn thu4 4.5 điểm), bỏ lọc ban ngày vì thu4 không hơn thu3.",
+  "real": 1,
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "style": "fda",
+    "apply_to": "synth"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 100
+  }
+}
