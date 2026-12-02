@@ -1,0 +1,19 @@
+{
+  "note": "Từ thu4 thêm đổi phong cách FDA cho ảnh mô phỏng: giả thuyết là mượn phổ màu ảnh train thật sẽ thu hẹp domain gap về màu và texture.",
+  "real": 1,
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "style": "fda",
+    "apply_to": "synth"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 100,
+    "night": 0
+  }
+}

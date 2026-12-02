@@ -1,0 +1,14 @@
+{
+  "note": "Từ thu2 chỉ thêm lật ngang fliplr 0.5: giả thuyết là đường phố gần đối xứng trái phải nên lật ngang tăng dữ liệu mà không sai box.",
+  "real": 1,
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 100
+  }
+}

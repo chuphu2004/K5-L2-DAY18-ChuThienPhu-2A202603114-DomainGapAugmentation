@@ -1,0 +1,12 @@
+{
+  "note": "Giảm còn 100 ảnh mô phỏng: giả thuyết là ít synthetic hơn thì ảnh thật chiếm tỉ trọng lớn hơn, ít lệch domain hơn.",
+  "real": 1,
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 100
+  }
+}

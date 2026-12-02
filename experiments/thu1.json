@@ -1,0 +1,12 @@
+{
+  "note": "Thêm 200 ảnh mô phỏng vào 30 ảnh thật: giả thuyết là nhiều vật thể đa dạng hơn sẽ tăng AP50 trên ảnh thật.",
+  "real": 1,
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 200
+  }
+}
