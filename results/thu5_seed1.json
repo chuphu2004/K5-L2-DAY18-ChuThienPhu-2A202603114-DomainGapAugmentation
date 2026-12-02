@@ -1,0 +1,85 @@
+{
+  "name": "thu5_seed1",
+  "seed": 1,
+  "config": {
+    "note": "Chạy lại đúng cấu hình thu5 với seed 1 để xem chênh AP50 giữa các lượt có vượt nhiễu do seed và cách lấy mẫu không.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "style": "fda",
+      "apply_to": "synth"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 75,
+  "labels": "32c7f09ee00c",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 36,
+        "tp": 12,
+        "fp": 4,
+        "ap50": 52.1,
+        "recall": 33.3,
+        "precision": 75.0
+      },
+      "car": {
+        "support": 108,
+        "tp": 63,
+        "fp": 12,
+        "ap50": 67.3,
+        "recall": 58.3,
+        "precision": 84.0
+      },
+      "all": {
+        "support": 144,
+        "tp": 75,
+        "fp": 16,
+        "ap50": 59.7,
+        "recall": 52.1,
+        "precision": 82.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}

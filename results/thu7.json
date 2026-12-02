@@ -1,0 +1,84 @@
+{
+  "name": "thu7",
+  "seed": 0,
+  "config": {
+    "note": "Kết hợp hai thay đổi có ích: fliplr (thu3 hơn thu2 5.7 điểm) và FDA (thu5 hơn thu4 4.5 điểm), bỏ lọc ban ngày vì thu4 không hơn thu3.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "style": "fda",
+      "apply_to": "synth"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 76,
+  "labels": "32c7f09ee00c",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 36,
+        "tp": 14,
+        "fp": 4,
+        "ap50": 58.4,
+        "recall": 38.9,
+        "precision": 77.8
+      },
+      "car": {
+        "support": 108,
+        "tp": 70,
+        "fp": 20,
+        "ap50": 70.7,
+        "recall": 64.8,
+        "precision": 77.8
+      },
+      "all": {
+        "support": 144,
+        "tp": 84,
+        "fp": 24,
+        "ap50": 64.5,
+        "recall": 58.3,
+        "precision": 77.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}
